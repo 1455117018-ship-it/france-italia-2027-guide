@@ -1,0 +1,26 @@
+{
+ "name": "法国 · 意大利 2027｜私人行程",
+ "short_name": "法意行程",
+ "start_url": "https://1455117018-ship-it.github.io/france-italia-2027-guide/",
+ "scope": "https://1455117018-ship-it.github.io/france-italia-2027-guide/",
+ "display": "standalone",
+ "background_color": "#f4f2ec",
+ "theme_color": "#17261f",
+ "icons": [
+  {
+   "src": "icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
